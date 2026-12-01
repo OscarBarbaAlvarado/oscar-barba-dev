@@ -1,4 +1,4 @@
-<h1 align="center">¡Hola! 👋 I'm Oscar Barba</h1>
+<h1 align="center">¡Hola!  I'm Oscar Barba</h1>
 <h3 align="center">Systems Engineer · Full Stack Web Developer</h3>
 
 <p align="center">
